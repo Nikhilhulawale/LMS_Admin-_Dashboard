@@ -1,0 +1,78 @@
+{
+  "students": [
+    {
+      "id": "af24",
+      "name": "Aman Bhau",
+      "email": "Aman123@gmail.com",
+      "course": "Python Development",
+      "phone": "+1234567890",
+      "status": "Active",
+      "enrollDate": "2025-08-15"
+    },
+    {
+      "id": "e734",
+      "name": "Rashtrapal ",
+      "email": "Ras007@gmail.com",
+      "course": "React Development",
+      "phone": "+1234567890",
+      "status": "Active",
+      "enrollDate": "2025-07-15"
+    },
+    {
+      "id": "8512",
+      "name": "Soham Bai",
+      "email": "Somaya@gmail.com",
+      "course": "JavaScript Basics",
+      "phone": "+1234567890",
+      "status": "Inactive",
+      "enrollDate": "2025-09-01"
+    },
+    {
+      "id": "0a7a",
+      "name": "Mitesh Bhau",
+      "email": "Mitesh10@gmail.com",
+      "course": "Python Development",
+      "phone": "+1234567890",
+      "status": "Active",
+      "enrollDate": "2025-08-15"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": "React Development",
+      "instructor": "Pratik ",
+      "duration": "3 months",
+      "students": "22",
+      "price": "$299",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "title": "Python Development",
+      "instructor": "Mukesh More",
+      "duration": "4 months",
+      "students": 18,
+      "price": "$399",
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "title": "JavaScript Basics",
+      "instructor": "Deepti Chaudhary",
+      "duration": "2 months",
+      "students": 32,
+      "price": "$199",
+      "status": "Active"
+    },
+    {
+      "id": "8278",
+      "title": "HTML5,CSS,Bootstrap",
+      "instructor": "Rutvik",
+      "duration": "1 month",
+      "students": "14",
+      "price": "$199",
+      "status": "Active"
+    }
+  ]
+}
